@@ -47,11 +47,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "pencil";
-  version = "1.1.48";
+  version = "1.1.54";
 
   src = fetchurl {
     url = "https://www.pencil.dev/download/Pencil-linux-x64.tar.gz";
-    hash = "sha256-ROm4J5lYqEw6On+vwI+94F6WqoA7Hn7F1YNVG3kGhpM=";
+    hash = "sha256-bYRyDwjTv/TXviTGD4YI2l5074jnlaIeE6SlbLAkTTs=";
   };
 
   nativeBuildInputs = [
